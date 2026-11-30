@@ -44,4 +44,4 @@ I will share my daily progress, learning experiences, reflections and practical 
 
 [Day 20 — Networking Basics I](Day-20.md)
 
-[Day 21 — TryHackMe: Introductory Networking](Day-21.md)
+[Day 22 — TryHackMe: DNS in Detail](Day-22.md)
