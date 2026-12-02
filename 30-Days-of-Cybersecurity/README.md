@@ -47,3 +47,5 @@ I will share my daily progress, learning experiences, reflections and practical 
 [Day 22 — TryHackMe: DNS in Detail](Day-22.md)
 
 [Day 23 — Networking Basics II: Network Threats and Defence](Day-23.md)
+
+[Day 24 — Learning Consistency](Day-24.md)
