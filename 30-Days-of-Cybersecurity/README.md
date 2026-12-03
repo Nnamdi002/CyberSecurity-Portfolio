@@ -49,3 +49,5 @@ I will share my daily progress, learning experiences, reflections and practical 
 [Day 23 — Networking Basics II: Network Threats and Defence](Day-23.md)
 
 [Day 24 — Learning Consistency](Day-24.md)
+
+[Day 25 — Everyday Cybersecurity Habits](Day-25.md)
