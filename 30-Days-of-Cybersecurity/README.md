@@ -51,3 +51,5 @@ I will share my daily progress, learning experiences, reflections and practical 
 [Day 24 — Learning Consistency](Day-24.md)
 
 [Day 25 — Everyday Cybersecurity Habits](Day-25.md)
+
+[Day 26 — Every Step Counts](Day-26.md)
