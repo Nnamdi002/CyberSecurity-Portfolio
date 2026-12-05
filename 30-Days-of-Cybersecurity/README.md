@@ -53,3 +53,5 @@ I will share my daily progress, learning experiences, reflections and practical 
 [Day 25 — Everyday Cybersecurity Habits](Day-25.md)
 
 [Day 26 — Every Step Counts](Day-26.md)
+
+[Day 27 — Complete Networking Basics II Revision](Day-27.md)
