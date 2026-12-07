@@ -57,3 +57,5 @@ I will share my daily progress, learning experiences, reflections and practical 
 [Day 27 — Complete Networking Basics II Revision](Day-27.md)
 
 [Day 28 — Understanding Cybersecurity Risks](Day-28.md)
+
+[Day 29 — Embracing the Learning Process](Day-29.md)
