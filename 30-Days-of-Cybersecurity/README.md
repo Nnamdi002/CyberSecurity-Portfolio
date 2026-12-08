@@ -59,3 +59,5 @@ I will share my daily progress, learning experiences, reflections and practical 
 [Day 28 — Understanding Cybersecurity Risks](Day-28.md)
 
 [Day 29 — Embracing the Learning Process](Day-29.md)
+
+[Day 30 — Cisco Packet Tracer and Completing My Cybersecurity Learning Challenge](Day-30.md)
